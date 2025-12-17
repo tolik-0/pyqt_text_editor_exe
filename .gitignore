@@ -1,0 +1,13 @@
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+*.py
+*.ico
+.venv/
+venv/
+
+# Keep only the one-file EXE artifact
+dist/*
+!dist/pyqt_text_editor.exe
